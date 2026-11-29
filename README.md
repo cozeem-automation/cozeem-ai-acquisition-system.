@@ -35,16 +35,17 @@ The workflow is organised into seven main stages:
 ## Workflow Screenshots
 
 ### 1. Complete Workflow Architecture
-![Complete n8n Workflow](screenshots/workflow-overview.png)
+![Complete n8n Workflow](workflow-overview.png.png)
 
 ### 2. Audience Segmentation
-![Audience Segmentation](screenshots/audience-segmentation.png)
+![Audience Segmentation](audience-segmentation.png.png)
 
 ### 3. Campaign Strategy Generation
-![Campaign Strategy Generation](screenshots/campaign-strategies.png)
+![Campaign Strategy Generation](campaign-strategies.png.png)
 
 ### 4. Performance Intelligence
-![Performance Intelligence](screenshots/performance-insights.png)
+![Performance Intelligence](performance-insight.png.png)
+
 Technology Stack
 
 - n8n – Workflow automation and orchestration.
