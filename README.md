@@ -32,6 +32,19 @@ The workflow is organised into seven main stages:
 6. Campaign Distribution Planning – Creates distribution tasks for proposed channels.
 7. Performance Intelligence – Stores campaign metrics and generates performance analysis.
 
+## Workflow Screenshots
+
+### 1. Complete Workflow Architecture
+![Complete n8n Workflow](screenshots/workflow-overview.png)
+
+### 2. Audience Segmentation
+![Audience Segmentation](screenshots/audience-segmentation.png)
+
+### 3. Campaign Strategy Generation
+![Campaign Strategy Generation](screenshots/campaign-strategies.png)
+
+### 4. Performance Intelligence
+![Performance Intelligence](screenshots/performance-insights.png)
 Technology Stack
 
 - n8n – Workflow automation and orchestration.
